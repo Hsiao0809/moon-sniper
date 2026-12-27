@@ -1,87 +1,557 @@
 {
-  "scanned_at": "2026-12-27T19:17:25.425933+00:00",
+  "scanned_at": "2026-12-27T23:02:47.655161+00:00",
   "total_scanned": 20,
   "mode": "scalp",
   "signals": [
     {
-      "symbol": "PSGUSDT",
-      "base": "PSG",
-      "price": "0.25900000",
-      "price_change_24h": "3.600",
-      "high_24h": "0.33100000",
-      "low_24h": "0.24600000",
-      "volume_24h_usdt": 3459135.0,
-      "volume_short_ratio": 2.47,
-      "volume_long_ratio": 2.09,
+      "symbol": "牛来USDT",
+      "base": "牛来",
+      "price": "0.03643000",
+      "price_change_24h": "3.348",
+      "high_24h": "0.03807000",
+      "low_24h": "0.03447000",
+      "volume_24h_usdt": 1407556.0,
+      "volume_short_ratio": 0.51,
+      "volume_long_ratio": 0.11,
       "consolidation_days": 0,
-      "consolidation_range_pct": 37.92,
+      "consolidation_range_pct": 10.44,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.5571,
-      "adx": 37.0,
+      "obi": 0.595,
+      "adx": 11.9,
       "scores": {
-        "volume": 69.2,
-        "volume_ratio": 44.0,
+        "volume": 28.2,
+        "volume_ratio": 0,
         "consolidation": 0,
-        "momentum": 80.7,
-        "breakout": 10,
+        "momentum": 80.4,
+        "breakout": 40,
         "smart_money": 0,
         "orderbook": 100,
-        "total": 64.3,
-        "short": 10
+        "total": 56.4,
+        "short": 40
       },
-      "trade_eligible": true,
-      "filter_reasons": [],
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "ADX不足"
+      ],
       "orderbook": {
-        "bid_vol_usdt": 86464.0,
-        "ask_vol_usdt": 25219.0,
-        "bid_ask_ratio": 3.43,
+        "bid_vol_usdt": 30678.0,
+        "ask_vol_usdt": 11910.0,
+        "bid_ask_ratio": 2.58,
         "support_score": 0,
         "resistance_score": 0
       },
       "smart_money": {},
-      "patterns": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.03,
+          "right_low": 0.03,
+          "neckline": 0.04,
+          "distance_pct": 0.38,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "double_top": {
+          "left_high": 0.04,
+          "right_high": 0.04,
+          "neckline": 0.03,
+          "distance_pct": 2.31,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
+        "volume_divergence": {
+          "type": "bearish_divergence",
+          "detail": "價格上漲但量比僅 0.30x",
+          "vol_ratio": 0.3
+        }
+      },
       "tags": [
-        "✅ 可交易",
-        "📗 買盤強勁"
+        "👀 觀察",
+        "未交易:量比不足/ADX不足",
+        "📗 買盤強勁",
+        "🔄 潛在雙底",
+        "⚠️ 潛在雙頂",
+        "🔻 量價背離",
+        "⚠️ 可能做空"
       ],
-      "scanned_at": "2026-12-27T19:17:25.408664+00:00"
+      "scanned_at": "2026-12-27T23:02:47.649313+00:00"
     },
     {
-      "symbol": "PUMPUSDT",
-      "base": "PUMP",
-      "price": "0.00343400",
-      "price_change_24h": "11.205",
-      "high_24h": "0.00350100",
-      "low_24h": "0.00307600",
-      "volume_24h_usdt": 10126697.0,
-      "volume_short_ratio": 0.52,
-      "volume_long_ratio": 1.22,
+      "symbol": "PROMUSDT",
+      "base": "PROM",
+      "price": "4.36100000",
+      "price_change_24h": "10.854",
+      "high_24h": "4.50700000",
+      "low_24h": "3.90800000",
+      "volume_24h_usdt": 6033435.0,
+      "volume_short_ratio": 0.09,
+      "volume_long_ratio": 0.1,
       "consolidation_days": 0,
-      "consolidation_range_pct": 16.0,
+      "consolidation_range_pct": 17.28,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.3895,
-      "adx": 74.22,
+      "obi": 0.466,
+      "adx": 69.56,
       "scores": {
         "volume": 100.0,
         "volume_ratio": 0,
         "consolidation": 0,
-        "momentum": 89.7,
-        "breakout": 70,
+        "momentum": 89.2,
+        "breakout": 40,
         "smart_money": 0,
-        "orderbook": 85.3,
-        "total": 57.0,
-        "short": 27
+        "orderbook": 65.1,
+        "total": 54.8,
+        "short": 67
       },
       "trade_eligible": false,
       "filter_reasons": [
         "量比不足"
       ],
       "orderbook": {
-        "bid_vol_usdt": 134038.0,
-        "ask_vol_usdt": 75871.0,
-        "bid_ask_ratio": 1.77,
+        "bid_vol_usdt": 10932.0,
+        "ask_vol_usdt": 8394.0,
+        "bid_ask_ratio": 1.3,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_top": {
+          "left_high": 4.51,
+          "right_high": 4.42,
+          "neckline": 4.08,
+          "distance_pct": 2.02,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
+        "volume_divergence": {
+          "type": "bearish_divergence",
+          "detail": "價格上漲但量比僅 0.30x",
+          "vol_ratio": 0.3
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足",
+        "🔥 強勢",
+        "📊 量爆增",
+        "⚠️ 潛在雙頂",
+        "🔻 量價背離",
+        "📉 做空訊號"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.636099+00:00"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "base": "SAHARA",
+      "price": "0.00445000",
+      "price_change_24h": "11.809",
+      "high_24h": "0.00517000",
+      "low_24h": "0.00389000",
+      "volume_24h_usdt": 10043310.0,
+      "volume_short_ratio": 0.6,
+      "volume_long_ratio": 0.28,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 36.05,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.2002,
+      "adx": 24.97,
+      "scores": {
+        "volume": 100.0,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 90.4,
+        "breakout": 10,
+        "smart_money": 0,
+        "orderbook": 91.9,
+        "total": 51.4,
+        "short": 22
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 46219.0,
+        "ask_vol_usdt": 22062.0,
+        "bid_ask_ratio": 2.09,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {},
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足/OBI偏弱",
+        "🔥 強勢",
+        "📊 量爆增",
+        "📗 買盤強勁"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.633856+00:00"
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "base": "PAXG",
+      "price": "3616.24000000",
+      "price_change_24h": "-0.027",
+      "high_24h": "3633.33000000",
+      "low_24h": "3611.91000000",
+      "volume_24h_usdt": 1374976.0,
+      "volume_short_ratio": 12.3,
+      "volume_long_ratio": 9.0,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 0.6,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.2662,
+      "adx": 4.41,
+      "scores": {
+        "volume": 27.5,
+        "volume_ratio": 100,
+        "consolidation": 70.0,
+        "momentum": 20,
+        "breakout": 70,
+        "smart_money": 0,
+        "orderbook": 85.1,
+        "total": 47.3,
+        "short": 0
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "OBI偏弱",
+        "ADX不足"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 46084.0,
+        "ask_vol_usdt": 26285.0,
+        "bid_ask_ratio": 1.75,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 3611.91,
+          "right_low": 3612.32,
+          "neckline": 3629.36,
+          "distance_pct": 0.01,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 0.34,
+          "sma20": 3618.53,
+          "upper": 3624.7612,
+          "lower": 3612.2988,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量爆12.3x",
+        "💤 盤整4.0天",
+        "🔄 可能反轉",
+        "📗 買盤強勁",
+        "🔄 潛在雙底",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.649828+00:00"
+    },
+    {
+      "symbol": "ZILUSDT",
+      "base": "ZIL",
+      "price": "0.00109900",
+      "price_change_24h": "7.534",
+      "high_24h": "0.00116400",
+      "low_24h": "0.00097000",
+      "volume_24h_usdt": 2151697.0,
+      "volume_short_ratio": 0.01,
+      "volume_long_ratio": 0.02,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 20.0,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.2304,
+      "adx": 51.15,
+      "scores": {
+        "volume": 43.0,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 85.3,
+        "breakout": 10,
+        "smart_money": 0,
+        "orderbook": 95.7,
+        "total": 47.0,
+        "short": 23
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 22422.0,
+        "ask_vol_usdt": 9804.0,
+        "bid_ask_ratio": 2.29,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.0,
+          "right_low": 0.0,
+          "neckline": 0.0,
+          "distance_pct": 1.02,
+          "broken": false,
+          "signal": "potential_bullish"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足/OBI偏弱",
+        "⚡ 上漲中",
+        "📗 買盤強勁",
+        "🔄 潛在雙底"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.642868+00:00"
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "base": "PIXEL",
+      "price": "0.00260000",
+      "price_change_24h": "5.263",
+      "high_24h": "0.00308000",
+      "low_24h": "0.00247000",
+      "volume_24h_usdt": 3692375.0,
+      "volume_short_ratio": 1.14,
+      "volume_long_ratio": 0.58,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 28.87,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.1922,
+      "adx": 2.12,
+      "scores": {
+        "volume": 73.8,
+        "volume_ratio": 5,
+        "consolidation": 0,
+        "momentum": 82.7,
+        "breakout": 10,
+        "smart_money": 0,
+        "orderbook": 94.5,
+        "total": 45.7,
+        "short": 18
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱",
+        "ADX不足"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 69185.0,
+        "ask_vol_usdt": 31065.0,
+        "bid_ask_ratio": 2.23,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.0,
+          "right_low": 0.0,
+          "neckline": 0.0,
+          "distance_pct": 0.78,
+          "broken": false,
+          "signal": "potential_bullish"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足/OBI偏弱",
+        "⚡ 上漲中",
+        "📊 量爆增",
+        "📗 買盤強勁",
+        "🔄 潛在雙底"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.637750+00:00"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "base": "SOXLB",
+      "price": "38.88000000",
+      "price_change_24h": "2.316",
+      "high_24h": "39.30000000",
+      "low_24h": "37.85000000",
+      "volume_24h_usdt": 6592317.0,
+      "volume_short_ratio": 12.2,
+      "volume_long_ratio": 15.52,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 4.11,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": -0.1375,
+      "adx": 55.24,
+      "scores": {
+        "volume": 100.0,
+        "volume_ratio": 100,
+        "consolidation": 70.0,
+        "momentum": 54.0,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 50,
+        "total": 44.9,
+        "short": 0
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 905356.0,
+        "ask_vol_usdt": 1119433.0,
+        "bid_ask_ratio": 0.81,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 37.96,
+          "right_low": 38.12,
+          "neckline": 39.17,
+          "distance_pct": 0.42,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 3.04,
+          "sma20": 38.3855,
+          "upper": 38.969,
+          "lower": 37.802,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量爆12.2x",
+        "💤 盤整4.0天",
+        "📊 量爆增",
+        "🔄 潛在雙底",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.635821+00:00"
+    },
+    {
+      "symbol": "BIOUSDT",
+      "base": "BIO",
+      "price": "0.01316000",
+      "price_change_24h": "4.694",
+      "high_24h": "0.01384000",
+      "low_24h": "0.01248000",
+      "volume_24h_usdt": 1674035.0,
+      "volume_short_ratio": 0.98,
+      "volume_long_ratio": 0.3,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 11.16,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.211,
+      "adx": 45.39,
+      "scores": {
+        "volume": 33.5,
+        "volume_ratio": 5,
+        "consolidation": 0,
+        "momentum": 82.0,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 81.1,
+        "total": 44.7,
+        "short": 10
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 25196.0,
+        "ask_vol_usdt": 16181.0,
+        "bid_ask_ratio": 1.56,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.01,
+          "right_low": 0.01,
+          "neckline": 0.01,
+          "distance_pct": 0.78,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 4.04,
+          "sma20": 0.0131,
+          "upper": 0.0133,
+          "lower": 0.0128,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足/OBI偏弱",
+        "📗 買盤強勁",
+        "🔄 潛在雙底",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.647226+00:00"
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "base": "PUMP",
+      "price": "0.00341600",
+      "price_change_24h": "9.312",
+      "high_24h": "0.00350100",
+      "low_24h": "0.00308900",
+      "volume_24h_usdt": 13962503.0,
+      "volume_short_ratio": 0.75,
+      "volume_long_ratio": 0.76,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 16.0,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.0536,
+      "adx": 30.45,
+      "scores": {
+        "volume": 100.0,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 87.4,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 50,
+        "total": 42.7,
+        "short": 23
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 99840.0,
+        "ask_vol_usdt": 102736.0,
+        "bid_ask_ratio": 0.97,
         "support_score": 0,
         "resistance_score": 0
       },
@@ -98,328 +568,123 @@
       },
       "tags": [
         "👀 觀察",
-        "未交易:量比不足",
-        "🔥 強勢",
+        "未交易:量比不足/OBI偏弱",
+        "⚡ 上漲中",
         "📊 量爆增",
-        "📗 買盤強勁",
         "🔄 潛在雙底"
       ],
-      "scanned_at": "2026-12-27T19:17:25.403464+00:00"
+      "scanned_at": "2026-12-27T23:02:47.632740+00:00"
     },
     {
-      "symbol": "PROMUSDT",
-      "base": "PROM",
-      "price": "4.38400000",
-      "price_change_24h": "11.581",
-      "high_24h": "4.50700000",
-      "low_24h": "3.90500000",
-      "volume_24h_usdt": 5705855.0,
-      "volume_short_ratio": 1.99,
-      "volume_long_ratio": 0.92,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 17.28,
+      "symbol": "INJUSDT",
+      "base": "INJ",
+      "price": "5.10800000",
+      "price_change_24h": "-1.618",
+      "high_24h": "5.25300000",
+      "low_24h": "5.02400000",
+      "volume_24h_usdt": 1916937.0,
+      "volume_short_ratio": 3.92,
+      "volume_long_ratio": 2.55,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 5.61,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.3333,
-      "adx": 80.51,
+      "obi": 0.292,
+      "adx": 48.38,
       "scores": {
-        "volume": 100.0,
-        "volume_ratio": 29.8,
-        "consolidation": 0,
-        "momentum": 90.1,
-        "breakout": 40,
-        "smart_money": 0,
-        "orderbook": 30,
-        "total": 53.2,
-        "short": 79
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 8586.0,
-        "ask_vol_usdt": 15218.0,
-        "bid_ask_ratio": 0.56,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_top": {
-          "left_high": 4.51,
-          "right_high": 4.42,
-          "neckline": 3.92,
-          "distance_pct": 2.02,
-          "broken": false,
-          "signal": "potential_bearish"
-        },
-        "volume_divergence": {
-          "type": "bearish_divergence",
-          "detail": "價格上漲但量比僅 0.27x",
-          "vol_ratio": 0.27
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足",
-        "🔥 強勢",
-        "📊 量爆增",
-        "📕 賣壓沉重",
-        "⚠️ 潛在雙頂",
-        "🔻 量價背離",
-        "📉 做空訊號"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.406161+00:00"
-    },
-    {
-      "symbol": "CFGUSDT",
-      "base": "CFG",
-      "price": "0.06090000",
-      "price_change_24h": "5.181",
-      "high_24h": "0.07010000",
-      "low_24h": "0.05730000",
-      "volume_24h_usdt": 2792163.0,
-      "volume_short_ratio": 4.42,
-      "volume_long_ratio": 1.96,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 22.34,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": -0.0664,
-      "adx": 27.69,
-      "scores": {
-        "volume": 55.8,
-        "volume_ratio": 81.3,
-        "consolidation": 0,
-        "momentum": 82.6,
+        "volume": 38.3,
+        "volume_ratio": 73.7,
+        "consolidation": 70.0,
+        "momentum": 20,
         "breakout": 10,
         "smart_money": 0,
-        "orderbook": 60.3,
-        "total": 50.1,
-        "short": 18
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 36435.0,
-        "ask_vol_usdt": 30219.0,
-        "bid_ask_ratio": 1.21,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "bollinger_squeeze": {
-          "bandwidth_pct": 3.93,
-          "sma20": 0.0612,
-          "upper": 0.0624,
-          "lower": 0.06,
-          "signal": "breakout_imminent"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:OBI偏弱",
-        "📊 量增4.42x",
-        "⚡ 上漲中",
-        "📦 壓縮待突破"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.409427+00:00"
-    },
-    {
-      "symbol": "BELUSDT",
-      "base": "BEL",
-      "price": "0.08050000",
-      "price_change_24h": "5.643",
-      "high_24h": "0.09330000",
-      "low_24h": "0.07550000",
-      "volume_24h_usdt": 2210832.0,
-      "volume_short_ratio": 1.12,
-      "volume_long_ratio": 0.46,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 27.46,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.2877,
-      "adx": 35.66,
-      "scores": {
-        "volume": 44.2,
-        "volume_ratio": 5,
-        "consolidation": 0,
-        "momentum": 83.1,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 100,
-        "total": 49.4,
-        "short": 18
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 12130.0,
-        "ask_vol_usdt": 6004.0,
-        "bid_ask_ratio": 2.02,
-        "support_score": 20,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {},
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "⚡ 上漲中",
-        "📗 買盤強勁",
-        "🛡️ 有支撐"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.411530+00:00"
-    },
-    {
-      "symbol": "SAHARAUSDT",
-      "base": "SAHARA",
-      "price": "0.00444000",
-      "price_change_24h": "10.723",
-      "high_24h": "0.00517000",
-      "low_24h": "0.00389000",
-      "volume_24h_usdt": 9710270.0,
-      "volume_short_ratio": 0.38,
-      "volume_long_ratio": 0.28,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 37.5,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.1635,
-      "adx": 28.21,
-      "scores": {
-        "volume": 100.0,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 89.1,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 63.1,
-        "total": 46.9,
-        "short": 12
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 43664.0,
-        "ask_vol_usdt": 34590.0,
-        "bid_ask_ratio": 1.26,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {},
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "🔥 強勢",
-        "📊 量爆增"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.403720+00:00"
-    },
-    {
-      "symbol": "MEUSDT",
-      "base": "ME",
-      "price": "0.02953000",
-      "price_change_24h": "-6.521",
-      "high_24h": "0.03343000",
-      "low_24h": "0.02937000",
-      "volume_24h_usdt": 1789431.0,
-      "volume_short_ratio": 0.29,
-      "volume_long_ratio": 0.21,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 38.21,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.7762,
-      "adx": 28.05,
-      "scores": {
-        "volume": 35.8,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 26.7,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 100,
-        "total": 46.1,
-        "short": 20
+        "orderbook": 50,
+        "total": 39.6,
+        "short": 60
       },
       "trade_eligible": false,
       "filter_reasons": [
         "24h動能不足",
-        "量比不足"
+        "OBI偏弱"
       ],
       "orderbook": {
-        "bid_vol_usdt": 35469.0,
-        "ask_vol_usdt": 13354.0,
-        "bid_ask_ratio": 2.66,
+        "bid_vol_usdt": 51881.0,
+        "ask_vol_usdt": 45864.0,
+        "bid_ask_ratio": 1.13,
         "support_score": 0,
         "resistance_score": 0
       },
       "smart_money": {},
       "patterns": {
         "double_bottom": {
-          "left_low": 0.03,
-          "right_low": 0.03,
-          "neckline": 0.03,
-          "distance_pct": 0.31,
+          "left_low": 5.02,
+          "right_low": 5.05,
+          "neckline": 5.21,
+          "distance_pct": 0.51,
           "broken": false,
           "signal": "potential_bullish"
         },
+        "double_top": {
+          "left_high": 5.25,
+          "right_high": 5.22,
+          "neckline": 5.09,
+          "distance_pct": 0.61,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
         "bollinger_squeeze": {
-          "bandwidth_pct": 4.33,
-          "sma20": 0.03,
-          "upper": 0.0307,
-          "lower": 0.0294,
+          "bandwidth_pct": 3.04,
+          "sma20": 5.1525,
+          "upper": 5.231,
+          "lower": 5.0741,
           "signal": "breakout_imminent"
+        },
+        "volume_divergence": {
+          "type": "bearish_divergence",
+          "detail": "價格上漲但量比僅 0.64x",
+          "vol_ratio": 0.64
         }
       },
       "tags": [
         "👀 觀察",
-        "未交易:24h動能不足/量比不足",
-        "📗 買盤強勁",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量增3.92x",
+        "💤 盤整4.0天",
+        "🔄 可能反轉",
         "🔄 潛在雙底",
-        "📦 壓縮待突破"
+        "⚠️ 潛在雙頂",
+        "📦 壓縮待突破",
+        "🔻 量價背離",
+        "📉 做空訊號"
       ],
-      "scanned_at": "2026-12-27T19:17:25.414821+00:00"
+      "scanned_at": "2026-12-27T23:02:47.644233+00:00"
     },
     {
-      "symbol": "EULUSDT",
-      "base": "EUL",
-      "price": "0.71600000",
-      "price_change_24h": "3.022",
-      "high_24h": "0.79500000",
-      "low_24h": "0.69200000",
-      "volume_24h_usdt": 3328447.0,
-      "volume_short_ratio": 0.42,
-      "volume_long_ratio": 0.2,
+      "symbol": "CFGUSDT",
+      "base": "CFG",
+      "price": "0.06160000",
+      "price_change_24h": "7.317",
+      "high_24h": "0.07010000",
+      "low_24h": "0.05730000",
+      "volume_24h_usdt": 2901956.0,
+      "volume_short_ratio": 1.65,
+      "volume_long_ratio": 1.7,
       "consolidation_days": 0,
-      "consolidation_range_pct": 16.74,
+      "consolidation_range_pct": 22.34,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.2562,
-      "adx": 66.4,
+      "obi": -0.0361,
+      "adx": 33.68,
       "scores": {
-        "volume": 66.6,
-        "volume_ratio": 0,
+        "volume": 58.0,
+        "volume_ratio": 16.0,
         "consolidation": 0,
-        "momentum": 80.0,
+        "momentum": 85.1,
         "breakout": 10,
         "smart_money": 0,
-        "orderbook": 83.1,
-        "total": 45.4,
-        "short": 15
+        "orderbook": 72.4,
+        "total": 39.3,
+        "short": 58
       },
       "trade_eligible": false,
       "filter_reasons": [
@@ -427,71 +692,81 @@
         "OBI偏弱"
       ],
       "orderbook": {
-        "bid_vol_usdt": 78433.0,
-        "ask_vol_usdt": 47453.0,
-        "bid_ask_ratio": 1.65,
+        "bid_vol_usdt": 31797.0,
+        "ask_vol_usdt": 21957.0,
+        "bid_ask_ratio": 1.45,
         "support_score": 0,
         "resistance_score": 0
       },
       "smart_money": {},
       "patterns": {
         "double_bottom": {
-          "left_low": 0.69,
-          "right_low": 0.7,
-          "neckline": 0.73,
-          "distance_pct": 1.14,
+          "left_low": 0.06,
+          "right_low": 0.06,
+          "neckline": 0.06,
+          "distance_pct": 0.5,
           "broken": false,
           "signal": "potential_bullish"
         },
+        "double_top": {
+          "left_high": 0.06,
+          "right_high": 0.06,
+          "neckline": 0.06,
+          "distance_pct": 1.58,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
         "bollinger_squeeze": {
-          "bandwidth_pct": 4.34,
-          "sma20": 0.7102,
-          "upper": 0.7257,
-          "lower": 0.6948,
+          "bandwidth_pct": 3.54,
+          "sma20": 0.0612,
+          "upper": 0.0623,
+          "lower": 0.0602,
           "signal": "breakout_imminent"
         },
         "volume_divergence": {
           "type": "bearish_divergence",
-          "detail": "價格上漲但量比僅 0.16x",
-          "vol_ratio": 0.16
+          "detail": "價格上漲但量比僅 0.77x",
+          "vol_ratio": 0.77
         }
       },
       "tags": [
         "👀 觀察",
         "未交易:量比不足/OBI偏弱",
-        "📗 買盤強勁",
+        "⚡ 上漲中",
         "🔄 潛在雙底",
+        "⚠️ 潛在雙頂",
         "📦 壓縮待突破",
-        "🔻 量價背離"
+        "🔻 量價背離",
+        "⚠️ 可能做空"
       ],
-      "scanned_at": "2026-12-27T19:17:25.408922+00:00"
+      "scanned_at": "2026-12-27T23:02:47.639329+00:00"
     },
     {
-      "symbol": "MONUSDT",
-      "base": "MON",
-      "price": "0.00923500",
-      "price_change_24h": "4.409",
-      "high_24h": "0.00952200",
-      "low_24h": "0.00875600",
-      "volume_24h_usdt": 2669896.0,
-      "volume_short_ratio": 1.09,
-      "volume_long_ratio": 1.45,
+      "symbol": "HOMEUSDT",
+      "base": "HOME",
+      "price": "0.00924000",
+      "price_change_24h": "18.919",
+      "high_24h": "0.00953000",
+      "low_24h": "0.00728000",
+      "volume_24h_usdt": 10306677.0,
+      "volume_short_ratio": 0.86,
+      "volume_long_ratio": 0.57,
       "consolidation_days": 0,
-      "consolidation_range_pct": 10.02,
-      "overbought_penalty": 0,
+      "consolidation_range_pct": 30.91,
+      "overbought_penalty": 7.8,
       "mode": "scalp",
-      "obi": 0.2454,
-      "adx": 52.0,
+      "obi": 0.0073,
+      "adx": 63.18,
       "scores": {
-        "volume": 53.4,
+        "volume": 100.0,
         "volume_ratio": 5,
         "consolidation": 0,
-        "momentum": 81.7,
+        "momentum": 98.7,
         "breakout": 40,
         "smart_money": 0,
-        "orderbook": 63.8,
-        "total": 44.1,
-        "short": 0
+        "orderbook": 60.2,
+        "total": 38.6,
+        "short": 30
       },
       "trade_eligible": false,
       "filter_reasons": [
@@ -499,9 +774,9 @@
         "OBI偏弱"
       ],
       "orderbook": {
-        "bid_vol_usdt": 14373.0,
-        "ask_vol_usdt": 11260.0,
-        "bid_ask_ratio": 1.28,
+        "bid_vol_usdt": 156176.0,
+        "ask_vol_usdt": 129692.0,
+        "bid_ask_ratio": 1.2,
         "support_score": 0,
         "resistance_score": 0
       },
@@ -511,7 +786,7 @@
           "left_low": 0.01,
           "right_low": 0.01,
           "neckline": 0.01,
-          "distance_pct": 0.7,
+          "distance_pct": 1.62,
           "broken": false,
           "signal": "potential_bullish"
         }
@@ -519,36 +794,38 @@
       "tags": [
         "👀 觀察",
         "未交易:量比不足/OBI偏弱",
+        "🔥 強勢",
+        "📊 量爆增",
         "🔄 潛在雙底"
       ],
-      "scanned_at": "2026-12-27T19:17:25.409928+00:00"
+      "scanned_at": "2026-12-27T23:02:47.633311+00:00"
     },
     {
-      "symbol": "NIGHTUSDT",
-      "base": "NIGHT",
-      "price": "0.04068000",
-      "price_change_24h": "7.165",
-      "high_24h": "0.04068000",
-      "low_24h": "0.03762000",
-      "volume_24h_usdt": 1320535.0,
-      "volume_short_ratio": 1.71,
-      "volume_long_ratio": 2.32,
+      "symbol": "BEAMXUSDT",
+      "base": "BEAMX",
+      "price": "0.00347500",
+      "price_change_24h": "3.515",
+      "high_24h": "0.00355300",
+      "low_24h": "0.00332700",
+      "volume_24h_usdt": 1451024.0,
+      "volume_short_ratio": 0.53,
+      "volume_long_ratio": 0.45,
       "consolidation_days": 0,
-      "consolidation_range_pct": 10.99,
+      "consolidation_range_pct": 8.92,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.1504,
-      "adx": 62.24,
+      "obi": 0.2299,
+      "adx": 28.43,
       "scores": {
-        "volume": 26.4,
-        "volume_ratio": 18.3,
+        "volume": 29.0,
+        "volume_ratio": 0,
         "consolidation": 0,
-        "momentum": 84.9,
-        "breakout": 100,
+        "momentum": 80.6,
+        "breakout": 40,
         "smart_money": 0,
-        "orderbook": 50,
-        "total": 43.1,
-        "short": 23
+        "orderbook": 30,
+        "total": 38.6,
+        "short": 0
       },
       "trade_eligible": false,
       "filter_reasons": [
@@ -556,9 +833,202 @@
         "OBI偏弱"
       ],
       "orderbook": {
-        "bid_vol_usdt": 11052.0,
-        "ask_vol_usdt": 10219.0,
-        "bid_ask_ratio": 1.08,
+        "bid_vol_usdt": 15965.0,
+        "ask_vol_usdt": 20872.0,
+        "bid_ask_ratio": 0.76,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.0,
+          "right_low": 0.0,
+          "neckline": 0.0,
+          "distance_pct": 1.27,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 4.94,
+          "sma20": 0.0034,
+          "upper": 0.0035,
+          "lower": 0.0034,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:量比不足/OBI偏弱",
+        "🔄 潛在雙底",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.648795+00:00"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "base": "LTC",
+      "price": "41.83000000",
+      "price_change_24h": "-0.759",
+      "high_24h": "42.98000000",
+      "low_24h": "41.62000000",
+      "volume_24h_usdt": 9844492.0,
+      "volume_short_ratio": 4.44,
+      "volume_long_ratio": 4.16,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 3.59,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.0466,
+      "adx": 69.87,
+      "scores": {
+        "volume": 100.0,
+        "volume_ratio": 81.6,
+        "consolidation": 70.0,
+        "momentum": 20,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 50,
+        "total": 38.5,
+        "short": 35
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 170504.0,
+        "ask_vol_usdt": 164511.0,
+        "bid_ask_ratio": 1.04,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_top": {
+          "left_high": 42.98,
+          "right_high": 42.83,
+          "neckline": 41.69,
+          "distance_pct": 0.35,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 3.44,
+          "sma20": 42.322,
+          "upper": 43.0509,
+          "lower": 41.5931,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量增4.44x",
+        "💤 盤整4.0天",
+        "📊 量爆增",
+        "🔄 可能反轉",
+        "⚠️ 潛在雙頂",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.634151+00:00"
+    },
+    {
+      "symbol": "PSGUSDT",
+      "base": "PSG",
+      "price": "0.25700000",
+      "price_change_24h": "-9.825",
+      "high_24h": "0.29000000",
+      "low_24h": "0.25300000",
+      "volume_24h_usdt": 1701562.0,
+      "volume_short_ratio": 0.08,
+      "volume_long_ratio": 0.03,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 37.92,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.5634,
+      "adx": 34.19,
+      "scores": {
+        "volume": 34.0,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 25.1,
+        "breakout": 10,
+        "smart_money": 0,
+        "orderbook": 100,
+        "total": 37.9,
+        "short": 10
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "量比不足"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 82083.0,
+        "ask_vol_usdt": 28404.0,
+        "bid_ask_ratio": 2.89,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 0.25,
+          "right_low": 0.26,
+          "neckline": 0.28,
+          "distance_pct": 0.78,
+          "broken": false,
+          "signal": "potential_bullish"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/量比不足",
+        "📗 買盤強勁",
+        "🔄 潛在雙底"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.646974+00:00"
+    },
+    {
+      "symbol": "NIGHTUSDT",
+      "base": "NIGHT",
+      "price": "0.03982000",
+      "price_change_24h": "4.132",
+      "high_24h": "0.04085000",
+      "low_24h": "0.03799000",
+      "volume_24h_usdt": 1458890.0,
+      "volume_short_ratio": 0.49,
+      "volume_long_ratio": 0.44,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 11.37,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.0982,
+      "adx": 10.36,
+      "scores": {
+        "volume": 29.2,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 81.3,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 50,
+        "total": 37.0,
+        "short": 0
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "量比不足",
+        "OBI偏弱",
+        "ADX不足"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 38921.0,
+        "ask_vol_usdt": 36818.0,
+        "bid_ask_ratio": 1.06,
         "support_score": 0,
         "resistance_score": 0
       },
@@ -568,258 +1038,63 @@
           "left_low": 0.04,
           "right_low": 0.04,
           "neckline": 0.04,
-          "distance_pct": 0.94,
+          "distance_pct": 0.72,
           "broken": false,
           "signal": "potential_bullish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 4.72,
+          "sma20": 0.0394,
+          "upper": 0.0403,
+          "lower": 0.0384,
+          "signal": "breakout_imminent"
         }
       },
       "tags": [
         "👀 觀察",
         "未交易:量比不足/OBI偏弱",
-        "📈 突破壓力",
-        "⚡ 上漲中",
-        "🔄 潛在雙底"
+        "🔄 潛在雙底",
+        "📦 壓縮待突破"
       ],
-      "scanned_at": "2026-12-27T19:17:25.418994+00:00"
+      "scanned_at": "2026-12-27T23:02:47.648544+00:00"
     },
     {
-      "symbol": "ZECUSDT",
-      "base": "ZEC",
-      "price": "827.60000000",
-      "price_change_24h": "2.820",
-      "high_24h": "836.00000000",
-      "low_24h": "794.00000000",
-      "volume_24h_usdt": 59188179.0,
-      "volume_short_ratio": 0.84,
-      "volume_long_ratio": 1.02,
-      "consolidation_days": 4.0,
-      "consolidation_range_pct": 5.99,
+      "symbol": "IDUSDT",
+      "base": "ID",
+      "price": "0.02050000",
+      "price_change_24h": "4.592",
+      "high_24h": "0.02450000",
+      "low_24h": "0.01940000",
+      "volume_24h_usdt": 3402356.0,
+      "volume_short_ratio": 0.0,
+      "volume_long_ratio": 0.0,
+      "consolidation_days": 0,
+      "consolidation_range_pct": 48.6,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.2421,
-      "adx": 63.11,
+      "obi": 0.0822,
+      "adx": 16.89,
       "scores": {
-        "volume": 100.0,
-        "volume_ratio": 5,
-        "consolidation": 70.0,
-        "momentum": 65.8,
-        "breakout": 70,
+        "volume": 68.0,
+        "volume_ratio": 0,
+        "consolidation": 0,
+        "momentum": 81.9,
+        "breakout": 10,
         "smart_money": 0,
         "orderbook": 50,
-        "total": 43.0,
-        "short": 0
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "24h動能不足",
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 367523.0,
-        "ask_vol_usdt": 340920.0,
-        "bid_ask_ratio": 1.08,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 794.5,
-          "right_low": 798.3,
-          "neckline": 827.6,
-          "distance_pct": 0.48,
-          "broken": false,
-          "signal": "potential_bullish"
-        },
-        "bollinger_squeeze": {
-          "bandwidth_pct": 3.86,
-          "sma20": 810.305,
-          "upper": 825.9421,
-          "lower": 794.6679,
-          "signal": "breakout_imminent"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:24h動能不足/量比不足",
-        "📊 量爆增",
-        "🔄 潛在雙底",
-        "📦 壓縮待突破"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.401812+00:00"
-    },
-    {
-      "symbol": "HYPERUSDT",
-      "base": "HYPER",
-      "price": "0.03270000",
-      "price_change_24h": "3.155",
-      "high_24h": "0.03520000",
-      "low_24h": "0.03160000",
-      "volume_24h_usdt": 1256976.0,
-      "volume_short_ratio": 0.08,
-      "volume_long_ratio": 0.18,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 12.46,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.2216,
-      "adx": 67.96,
-      "scores": {
-        "volume": 25.1,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 80.2,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 80.6,
-        "total": 42.3,
-        "short": 25
+        "total": 36.1,
+        "short": 10
       },
       "trade_eligible": false,
       "filter_reasons": [
         "量比不足",
-        "OBI偏弱"
+        "OBI偏弱",
+        "ADX不足"
       ],
       "orderbook": {
-        "bid_vol_usdt": 55399.0,
-        "ask_vol_usdt": 36187.0,
-        "bid_ask_ratio": 1.53,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 0.03,
-          "right_low": 0.03,
-          "neckline": 0.03,
-          "distance_pct": 0.63,
-          "broken": false,
-          "signal": "potential_bullish"
-        },
-        "double_top": {
-          "left_high": 0.04,
-          "right_high": 0.03,
-          "neckline": 0.03,
-          "distance_pct": 2.56,
-          "broken": false,
-          "signal": "potential_bearish"
-        },
-        "bollinger_squeeze": {
-          "bandwidth_pct": 4.65,
-          "sma20": 0.0324,
-          "upper": 0.0331,
-          "lower": 0.0316,
-          "signal": "breakout_imminent"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "📗 買盤強勁",
-        "🔄 潛在雙底",
-        "⚠️ 潛在雙頂",
-        "📦 壓縮待突破"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.419216+00:00"
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "base": "HOME",
-      "price": "0.00919000",
-      "price_change_24h": "18.734",
-      "high_24h": "0.00940000",
-      "low_24h": "0.00728000",
-      "volume_24h_usdt": 8031128.0,
-      "volume_short_ratio": 1.17,
-      "volume_long_ratio": 2.66,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 29.12,
-      "overbought_penalty": 7.5,
-      "mode": "scalp",
-      "obi": 0.0706,
-      "adx": 81.4,
-      "scores": {
-        "volume": 100.0,
-        "volume_ratio": 5,
-        "consolidation": 0,
-        "momentum": 98.5,
-        "breakout": 70,
-        "smart_money": 0,
-        "orderbook": 80.2,
-        "total": 41.6,
-        "short": 30
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 156043.0,
-        "ask_vol_usdt": 103426.0,
-        "bid_ask_ratio": 1.51,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 0.01,
-          "right_low": 0.01,
-          "neckline": 0.01,
-          "distance_pct": 1.36,
-          "broken": false,
-          "signal": "potential_bullish"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "🔥 強勢",
-        "📊 量爆增",
-        "📗 買盤強勁",
-        "🔄 潛在雙底"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.405080+00:00"
-    },
-    {
-      "symbol": "THEUSDT",
-      "base": "THE",
-      "price": "0.02420000",
-      "price_change_24h": "18.049",
-      "high_24h": "0.02860000",
-      "low_24h": "0.02010000",
-      "volume_24h_usdt": 3797644.0,
-      "volume_short_ratio": 0.5,
-      "volume_long_ratio": 1.65,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 42.29,
-      "overbought_penalty": 6.1,
-      "mode": "scalp",
-      "obi": 0.1706,
-      "adx": 52.45,
-      "scores": {
-        "volume": 76.0,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 97.7,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 85.6,
-        "total": 41.5,
-        "short": 15
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 56576.0,
-        "ask_vol_usdt": 31766.0,
-        "bid_ask_ratio": 1.78,
+        "bid_vol_usdt": 48894.0,
+        "ask_vol_usdt": 49634.0,
+        "bid_ask_ratio": 0.99,
         "support_score": 0,
         "resistance_score": 0
       },
@@ -828,7 +1103,7 @@
         "double_bottom": {
           "left_low": 0.02,
           "right_low": 0.02,
-          "neckline": 0.03,
+          "neckline": 0.02,
           "distance_pct": 0.5,
           "broken": false,
           "signal": "potential_bullish"
@@ -837,39 +1112,36 @@
       "tags": [
         "👀 觀察",
         "未交易:量比不足/OBI偏弱",
-        "🔥 強勢",
-        "📊 量爆增",
-        "📗 買盤強勁",
         "🔄 潛在雙底"
       ],
-      "scanned_at": "2026-12-27T19:17:25.407669+00:00"
+      "scanned_at": "2026-12-27T23:02:47.638542+00:00"
     },
     {
-      "symbol": "BIOUSDT",
-      "base": "BIO",
-      "price": "0.01305000",
-      "price_change_24h": "4.067",
-      "high_24h": "0.01384000",
-      "low_24h": "0.01246000",
-      "volume_24h_usdt": 1562975.0,
-      "volume_short_ratio": 0.23,
-      "volume_long_ratio": 0.1,
+      "symbol": "BELUSDT",
+      "base": "BEL",
+      "price": "0.08150000",
+      "price_change_24h": "5.707",
+      "high_24h": "0.09330000",
+      "low_24h": "0.07620000",
+      "volume_24h_usdt": 2239221.0,
+      "volume_short_ratio": 0.53,
+      "volume_long_ratio": 0.23,
       "consolidation_days": 0,
-      "consolidation_range_pct": 11.16,
+      "consolidation_range_pct": 26.77,
       "overbought_penalty": 0,
       "mode": "scalp",
-      "obi": 0.1417,
-      "adx": 41.57,
+      "obi": -0.0042,
+      "adx": 40.78,
       "scores": {
-        "volume": 31.3,
+        "volume": 44.8,
         "volume_ratio": 0,
         "consolidation": 0,
-        "momentum": 81.3,
+        "momentum": 83.2,
         "breakout": 10,
         "smart_money": 0,
-        "orderbook": 80.8,
-        "total": 41.0,
-        "short": 0
+        "orderbook": 65.7,
+        "total": 35.8,
+        "short": 33
       },
       "trade_eligible": false,
       "filter_reasons": [
@@ -877,347 +1149,179 @@
         "OBI偏弱"
       ],
       "orderbook": {
-        "bid_vol_usdt": 31426.0,
-        "ask_vol_usdt": 20435.0,
-        "bid_ask_ratio": 1.54,
+        "bid_vol_usdt": 10477.0,
+        "ask_vol_usdt": 7975.0,
+        "bid_ask_ratio": 1.31,
         "support_score": 0,
         "resistance_score": 0
       },
       "smart_money": {},
       "patterns": {
         "double_bottom": {
-          "left_low": 0.01,
-          "right_low": 0.01,
-          "neckline": 0.01,
-          "distance_pct": 2.5,
-          "broken": false,
-          "signal": "potential_bullish"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "📗 買盤強勁",
-        "🔄 潛在雙底"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.416671+00:00"
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "base": "XAUT",
-      "price": "3636.15000000",
-      "price_change_24h": "0.264",
-      "high_24h": "3637.25000000",
-      "low_24h": "3625.01000000",
-      "volume_24h_usdt": 1517612.0,
-      "volume_short_ratio": 2.39,
-      "volume_long_ratio": 2.36,
-      "consolidation_days": 4.0,
-      "consolidation_range_pct": 0.4,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.5059,
-      "adx": 75.5,
-      "scores": {
-        "volume": 30.4,
-        "volume_ratio": 41.6,
-        "consolidation": 70.0,
-        "momentum": 6.2,
-        "breakout": 70,
-        "smart_money": 0,
-        "orderbook": 100,
-        "total": 40.2,
-        "short": 15
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "24h動能不足"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 76350.0,
-        "ask_vol_usdt": 40930.0,
-        "bid_ask_ratio": 1.87,
-        "support_score": 20,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 3625.01,
-          "right_low": 3625.15,
-          "neckline": 3638.03,
-          "distance_pct": 0.0,
-          "broken": false,
-          "signal": "potential_bullish"
-        },
-        "bollinger_squeeze": {
-          "bandwidth_pct": 0.29,
-          "sma20": 3628.0015,
-          "upper": 3633.3255,
-          "lower": 3622.6775,
-          "signal": "breakout_imminent"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:24h動能不足",
-        "💤 盤整4.0天",
-        "📗 買盤強勁",
-        "🛡️ 有支撐",
-        "🔄 潛在雙底",
-        "📦 壓縮待突破"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.416922+00:00"
-    },
-    {
-      "symbol": "PIXELUSDT",
-      "base": "PIXEL",
-      "price": "0.00265000",
-      "price_change_24h": "5.578",
-      "high_24h": "0.00308000",
-      "low_24h": "0.00240000",
-      "volume_24h_usdt": 3811948.0,
-      "volume_short_ratio": 0.34,
-      "volume_long_ratio": 0.14,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 29.41,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.0629,
-      "adx": 17.51,
-      "scores": {
-        "volume": 76.2,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 83.0,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 80.5,
-        "total": 39.6,
-        "short": 8
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱",
-        "ADX不足"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 55119.0,
-        "ask_vol_usdt": 36140.0,
-        "bid_ask_ratio": 1.53,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {},
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "⚡ 上漲中",
-        "📊 量爆增",
-        "📗 買盤強勁"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.407421+00:00"
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "base": "MIRA",
-      "price": "0.02614000",
-      "price_change_24h": "3.443",
-      "high_24h": "0.02900000",
-      "low_24h": "0.02490000",
-      "volume_24h_usdt": 2689152.0,
-      "volume_short_ratio": 0.16,
-      "volume_long_ratio": 0.06,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 16.56,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.054,
-      "adx": 41.7,
-      "scores": {
-        "volume": 53.8,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 80.5,
-        "breakout": 10,
-        "smart_money": 0,
-        "orderbook": 71.7,
-        "total": 38.1,
-        "short": 15
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 14530.0,
-        "ask_vol_usdt": 10130.0,
-        "bid_ask_ratio": 1.43,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 0.02,
-          "right_low": 0.03,
-          "neckline": 0.03,
-          "distance_pct": 2.35,
+          "left_low": 0.08,
+          "right_low": 0.08,
+          "neckline": 0.08,
+          "distance_pct": 0.39,
           "broken": false,
           "signal": "potential_bullish"
         },
         "volume_divergence": {
           "type": "bearish_divergence",
-          "detail": "價格上漲但量比僅 0.28x",
-          "vol_ratio": 0.28
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:量比不足/OBI偏弱",
-        "🔄 潛在雙底",
-        "🔻 量價背離"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.409669+00:00"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "base": "LTC",
-      "price": "42.71000000",
-      "price_change_24h": "1.715",
-      "high_24h": "42.98000000",
-      "low_24h": "41.66000000",
-      "volume_24h_usdt": 9338057.0,
-      "volume_short_ratio": 1.14,
-      "volume_long_ratio": 0.89,
-      "consolidation_days": 4.0,
-      "consolidation_range_pct": 3.89,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.1891,
-      "adx": 13.73,
-      "scores": {
-        "volume": 100.0,
-        "volume_ratio": 5,
-        "consolidation": 70.0,
-        "momentum": 40.0,
-        "breakout": 70,
-        "smart_money": 0,
-        "orderbook": 74.1,
-        "total": 35.6,
-        "short": 40
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "24h動能不足",
-        "量比不足",
-        "OBI偏弱",
-        "ADX不足"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 191304.0,
-        "ask_vol_usdt": 129123.0,
-        "bid_ask_ratio": 1.48,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 41.66,
-          "right_low": 41.92,
-          "neckline": 42.77,
-          "distance_pct": 0.62,
-          "broken": false,
-          "signal": "potential_bullish"
-        },
-        "double_top": {
-          "left_high": 42.98,
-          "right_high": 42.83,
-          "neckline": 41.71,
-          "distance_pct": 0.35,
-          "broken": false,
-          "signal": "potential_bearish"
-        },
-        "bollinger_squeeze": {
-          "bandwidth_pct": 3.43,
-          "sma20": 42.3305,
-          "upper": 43.0554,
-          "lower": 41.6056,
-          "signal": "breakout_imminent"
-        }
-      },
-      "tags": [
-        "👀 觀察",
-        "未交易:24h動能不足/量比不足",
-        "📊 量爆增",
-        "🔄 潛在雙底",
-        "⚠️ 潛在雙頂",
-        "📦 壓縮待突破",
-        "⚠️ 可能做空"
-      ],
-      "scanned_at": "2026-12-27T19:17:25.404002+00:00"
-    },
-    {
-      "symbol": "牛来USDT",
-      "base": "牛来",
-      "price": "0.03705000",
-      "price_change_24h": "5.017",
-      "high_24h": "0.03807000",
-      "low_24h": "0.03447000",
-      "volume_24h_usdt": 1385572.0,
-      "volume_short_ratio": 0.23,
-      "volume_long_ratio": 0.29,
-      "consolidation_days": 0,
-      "consolidation_range_pct": 10.44,
-      "overbought_penalty": 0,
-      "mode": "scalp",
-      "obi": 0.0394,
-      "adx": 42.73,
-      "scores": {
-        "volume": 27.7,
-        "volume_ratio": 0,
-        "consolidation": 0,
-        "momentum": 82.4,
-        "breakout": 40,
-        "smart_money": 0,
-        "orderbook": 50,
-        "total": 35.4,
-        "short": 23
-      },
-      "trade_eligible": false,
-      "filter_reasons": [
-        "量比不足",
-        "OBI偏弱"
-      ],
-      "orderbook": {
-        "bid_vol_usdt": 15072.0,
-        "ask_vol_usdt": 16286.0,
-        "bid_ask_ratio": 0.93,
-        "support_score": 0,
-        "resistance_score": 0
-      },
-      "smart_money": {},
-      "patterns": {
-        "double_bottom": {
-          "left_low": 0.03,
-          "right_low": 0.03,
-          "neckline": 0.04,
-          "distance_pct": 0.4,
-          "broken": false,
-          "signal": "potential_bullish"
+          "detail": "價格上漲但量比僅 0.19x",
+          "vol_ratio": 0.19
         }
       },
       "tags": [
         "👀 觀察",
         "未交易:量比不足/OBI偏弱",
         "⚡ 上漲中",
-        "🔄 潛在雙底"
+        "🔄 潛在雙底",
+        "🔻 量價背離"
       ],
-      "scanned_at": "2026-12-27T19:17:25.417839+00:00"
+      "scanned_at": "2026-12-27T23:02:47.641788+00:00"
+    },
+    {
+      "symbol": "CRCLBUSDT",
+      "base": "CRCLB",
+      "price": "47.90000000",
+      "price_change_24h": "-0.125",
+      "high_24h": "48.61000000",
+      "low_24h": "47.61000000",
+      "volume_24h_usdt": 1894226.0,
+      "volume_short_ratio": 3.51,
+      "volume_long_ratio": 2.02,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 2.73,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": 0.1588,
+      "adx": 50.37,
+      "scores": {
+        "volume": 37.9,
+        "volume_ratio": 67.7,
+        "consolidation": 70.0,
+        "momentum": 20,
+        "breakout": 40,
+        "smart_money": 0,
+        "orderbook": 50,
+        "total": 34.3,
+        "short": 25
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "OBI偏弱"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 174307.0,
+        "ask_vol_usdt": 175801.0,
+        "bid_ask_ratio": 0.99,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "double_bottom": {
+          "left_low": 47.61,
+          "right_low": 47.65,
+          "neckline": 48.53,
+          "distance_pct": 0.08,
+          "broken": false,
+          "signal": "potential_bullish"
+        },
+        "double_top": {
+          "left_high": 48.61,
+          "right_high": 48.48,
+          "neckline": 47.76,
+          "distance_pct": 0.27,
+          "broken": false,
+          "signal": "potential_bearish"
+        },
+        "bollinger_squeeze": {
+          "bandwidth_pct": 1.91,
+          "sma20": 48.1445,
+          "upper": 48.6046,
+          "lower": 47.6844,
+          "signal": "breakout_imminent"
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量增3.51x",
+        "💤 盤整4.0天",
+        "🔄 可能反轉",
+        "🔄 潛在雙底",
+        "⚠️ 潛在雙頂",
+        "📦 壓縮待突破"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.644772+00:00"
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "base": "XAUT",
+      "price": "3625.19000000",
+      "price_change_24h": "-0.018",
+      "high_24h": "3643.94000000",
+      "low_24h": "3621.56000000",
+      "volume_24h_usdt": 2259195.0,
+      "volume_short_ratio": 26.4,
+      "volume_long_ratio": 32.81,
+      "consolidation_days": 4.0,
+      "consolidation_range_pct": 0.62,
+      "overbought_penalty": 0,
+      "mode": "scalp",
+      "obi": -0.0528,
+      "adx": 1.58,
+      "scores": {
+        "volume": 45.2,
+        "volume_ratio": 100,
+        "consolidation": 70.0,
+        "momentum": 20,
+        "breakout": 70,
+        "smart_money": 0,
+        "orderbook": 30,
+        "total": 32.8,
+        "short": 0
+      },
+      "trade_eligible": false,
+      "filter_reasons": [
+        "24h動能不足",
+        "OBI偏弱",
+        "ADX不足"
+      ],
+      "orderbook": {
+        "bid_vol_usdt": 69960.0,
+        "ask_vol_usdt": 103998.0,
+        "bid_ask_ratio": 0.67,
+        "support_score": 0,
+        "resistance_score": 0
+      },
+      "smart_money": {},
+      "patterns": {
+        "bollinger_squeeze": {
+          "bandwidth_pct": 0.31,
+          "sma20": 3628.584,
+          "upper": 3634.1608,
+          "lower": 3623.0072,
+          "signal": "breakout_imminent"
+        },
+        "volume_divergence": {
+          "type": "healthy_down",
+          "detail": "下跌量增，趨勢健康",
+          "vol_ratio": 2.17
+        }
+      },
+      "tags": [
+        "👀 觀察",
+        "未交易:24h動能不足/OBI偏弱",
+        "📊 量爆26.4x",
+        "💤 盤整4.0天",
+        "🔄 可能反轉",
+        "📦 壓縮待突破",
+        "✅ 量價健康"
+      ],
+      "scanned_at": "2026-12-27T23:02:47.641523+00:00"
     }
   ]
 }
